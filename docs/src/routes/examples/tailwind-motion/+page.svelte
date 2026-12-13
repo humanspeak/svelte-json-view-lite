@@ -27,7 +27,7 @@
             tag: 'MOTION',
             title: { accent: 'tailwind + motion', end: '.' },
             description:
-                'A little polish goes a long way. Rounded rows, vivid values, hover borders, and click-to-copy feedback that makes structured data feel at home in your app.',
+                'A little polish goes a long way. Rounded rows, vivid values, hover borders, and click-to-copy feedback powered by [@humanspeak/svelte-motion](https://motion.svelte.page). See [Snippet Overrides](/docs/snippet-overrides) and [Themes & CSS variables](/docs/themes).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,
@@ -56,9 +56,9 @@
     </p>
     <p>
         Copy the demo into a Svelte 5 project with Tailwind CSS configured and
-        <code>@humanspeak/svelte-motion</code> and <code>@lucide/svelte</code> installed. Keep the utility
-        class names as complete strings so Tailwind can detect them. The palette is local to this viewer
-        and does not change your site theme.
+        <a href="https://motion.svelte.page"><code>@humanspeak/svelte-motion</code></a> and
+        <code>@lucide/svelte</code> installed. Keep the utility class names as complete strings so Tailwind
+        can detect them. The palette is local to this viewer and does not change your site theme.
     </p>
     <p>
         <a href="https://motion.svelte.page/">Svelte Motion</a> adds a spring-driven palette

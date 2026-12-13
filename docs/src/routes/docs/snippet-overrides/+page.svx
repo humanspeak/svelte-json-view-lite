@@ -197,7 +197,7 @@ Snippets only replace the value cell. The surrounding container, punctuation, an
 
 Use `row`, `expander`, `collapsed`, and `childGroup` to customize the tree’s structure.
 The viewer owns expansion, veto callbacks, keyboard navigation, and focus. Your snippets own
-presentation, including declarative Svelte Motion components.
+presentation, including declarative [@humanspeak/svelte-motion](https://motion.svelte.page) components.
 
 | Snippet | Receives | Responsibility |
 | --- | --- | --- |

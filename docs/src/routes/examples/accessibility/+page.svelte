@@ -30,7 +30,7 @@
             tag: 'A11Y',
             title: { accent: 'aria treeview', end: '.' },
             description:
-                'Inspect how the viewer exposes tree roles, expansion state, labelled controls, and keyboard-ready focus behavior.',
+                'Inspect how the viewer exposes tree roles, expansion state, labelled controls, and keyboard-ready focus behavior. Read the [Accessibility treeview guide](/docs/accessibility) and [JsonView props](/docs/api/json-view).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

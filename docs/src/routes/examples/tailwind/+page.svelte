@@ -27,7 +27,7 @@
             tag: 'THEMING',
             title: { accent: 'tailwind tree', end: '.' },
             description:
-                'A little polish goes a long way. Rounded rows, vivid values, and a palette that makes structured data feel at home in your app.',
+                'A little polish goes a long way. Rounded rows, vivid values, and a palette that makes structured data feel at home in your app. See [Themes & CSS variables](/docs/themes) and [JsonView props](/docs/api/json-view).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

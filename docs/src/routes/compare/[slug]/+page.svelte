@@ -2,10 +2,42 @@
     import { ComparisonPageV2, type CompareSlugLoadData } from '@humanspeak/docs-kit'
     import { comparisons, getCompetitor, ours } from '#lib/compare-data.js'
 
+    const exampleLinks: Record<string, { href: string; label: string }> = {
+        'vs-zerodevx-svelte-json-view': {
+            href: '/examples/snippet-overrides',
+            label: 'snippet overrides example'
+        },
+        'vs-react-json-view-lite': {
+            href: '/examples/edge-cases',
+            label: 'edge cases example'
+        },
+        'vs-svelte-jsoneditor': {
+            href: '/examples/playground',
+            label: 'live playground example'
+        },
+        'vs-vanilla-jsoneditor': {
+            href: '/examples/click-to-expand',
+            label: 'click-to-expand example'
+        },
+        'vs-react-json-view': {
+            href: '/examples/playground',
+            label: 'live playground example'
+        },
+        'vs-uiw-react-json-view': {
+            href: '/examples/css-variables',
+            label: 'CSS variable themer example'
+        },
+        'vs-textea-json-viewer': {
+            href: '/examples/accessibility',
+            label: 'ARIA treeview example'
+        }
+    }
+
     const { data }: { data: CompareSlugLoadData } = $props()
     const evidence = $derived(getCompetitor(data.competitor.slug))
     const comparison = $derived(getCompetitor(data.competitor.slug) ?? data.competitor)
     const others = $derived(comparisons.filter((c) => c.slug !== data.competitor.slug))
+    const example = $derived(exampleLinks[data.competitor.slug])
     const isUpstream = $derived(
         'relationship' in comparison && comparison.relationship === 'upstream'
     )
@@ -34,6 +66,8 @@
         {others}
         {ours}
         getStartedHref={isUpstream ? '/docs/migration' : '/docs/getting-started'}
+        examplesHref={example?.href}
+        examplesLabel={example?.label}
         footerCta={isUpstream
             ? {
                   href: '/docs/migration',
