@@ -1,18 +1,18 @@
 {
-    "last_run": "2026-09-28",
+    "last_run": "2026-12-09",
     "run_type": "delta",
-    "fetched_at": "2026-09-28T11:01:00Z",
+    "fetched_at": "2026-12-09T06:00:32Z",
     "self": {
         "npm": "@humanspeak/svelte-json-view-lite",
         "repo": "humanspeak/svelte-json-view-lite",
-        "latest_version": "0.2.3",
-        "last_publish": "2026-09-23",
-        "weekly_downloads": 1281,
+        "latest_version": "0.2.5",
+        "last_publish": "2026-09-30",
+        "weekly_downloads": 336,
         "svelte_peer": "^5.0.0",
-        "stars": 2,
+        "stars": 3,
         "archived": false,
-        "pushed_at": "2026-09-27",
-        "last_release": "2026-09-23",
+        "pushed_at": "2026-10-27",
+        "last_release": "2026-09-30",
         "error": null
     },
     "upstream": [
@@ -21,9 +21,9 @@
             "repo": "AnyRoad/react-json-view-lite",
             "latest_version": "2.5.0",
             "last_publish": "2025-09-06",
-            "weekly_downloads": 2001005,
+            "weekly_downloads": 2910966,
             "svelte_peer": null,
-            "stars": 245,
+            "stars": 246,
             "archived": false,
             "pushed_at": "2026-02-16",
             "last_release": "2025-09-06",
@@ -34,14 +34,14 @@
         {
             "npm": "@zerodevx/svelte-json-view",
             "repo": "zerodevx/svelte-json-view",
-            "latest_version": "2.0.0",
-            "last_publish": "2026-07-31",
-            "weekly_downloads": 46983,
+            "latest_version": "2.0.2",
+            "last_publish": "2026-11-15",
+            "weekly_downloads": 27515,
             "svelte_peer": "^5.0.0",
             "stars": 61,
             "archived": false,
-            "pushed_at": "2026-07-31",
-            "last_release": "2026-07-31",
+            "pushed_at": "2026-12-07",
+            "last_release": "2026-11-15",
             "error": null,
             "first_seen": "2026-09-02",
             "note": "Direct Svelte 5 runes-native read-only rival. Promoted to config.competitors 2026-09-23; comparison shipped in PR #42 (18ecfb9). Ahrefs keyword tracking was cancelled (HUM-12); use GSC for ongoing search measurement."
@@ -49,27 +49,27 @@
         {
             "npm": "svelte-jsoneditor",
             "repo": "josdejong/svelte-jsoneditor",
-            "latest_version": "3.13.0",
-            "last_publish": "2026-07-24",
-            "weekly_downloads": 40439,
+            "latest_version": "3.13.1",
+            "last_publish": "2026-11-12",
+            "weekly_downloads": 41666,
             "svelte_peer": "^5.0.0",
-            "stars": 1266,
+            "stars": 1279,
             "archived": false,
-            "pushed_at": "2026-07-24",
-            "last_release": "2026-07-24",
+            "pushed_at": "2026-11-18",
+            "last_release": "2026-11-12",
             "error": null
         },
         {
             "npm": "vanilla-jsoneditor",
             "repo": "josdejong/svelte-jsoneditor",
-            "latest_version": "3.13.0",
-            "last_publish": "2026-07-24",
-            "weekly_downloads": 262061,
+            "latest_version": "3.13.1",
+            "last_publish": "2026-11-12",
+            "weekly_downloads": 354482,
             "svelte_peer": null,
-            "stars": 1266,
+            "stars": 1279,
             "archived": false,
-            "pushed_at": "2026-07-24",
-            "last_release": "2026-07-24",
+            "pushed_at": "2026-11-18",
+            "last_release": "2026-11-12",
             "error": null
         }
     ],
@@ -79,22 +79,22 @@
             "repo": "sveltejs/svelte-json-tree",
             "latest_version": "2.2.1",
             "last_publish": "2024-12-10",
-            "weekly_downloads": 1394,
+            "weekly_downloads": 3271,
             "svelte_peer": "^4.0.0 || ^5.0.0",
             "stars": 14,
             "archived": false,
             "pushed_at": "2025-09-10",
-            "last_release": null,
+            "last_release": "2024-12-10",
             "error": null,
             "first_seen": "2026-09-24",
-            "note": "Fetched manually (not in config). 1394/wk on 2026-09-28, just above our 1281. HUM-13 open."
+            "note": "Fetched manually (not in config). 1394/wk on 2026-09-28, just above our 1281. HUM-13 open. | 2026-10-03: fetched manually, no new version, 1564/wk. | 2026-10-06: no new version, 1814/wk. | 2026-10-11: no new version, 1454/wk. | 2026-10-15: no new version, 1689/wk. | 2026-10-20: no new version, 1180/wk (npm 0-day gap 10-13..10-15). | 2026-10-25: no new version, 962/wk (npm 0-day gaps 10-19..21, 10-23..24). | 2026-10-29: no new version, 1922/wk (npm 0-day 10-21). | 2026-11-01: no new version, 2305/wk. | 2026-11-04: no new version, 2113/wk. | 2026-11-07: no new version, 1875/wk. | 2026-11-10: no new version, 2060/wk. | 2026-11-14: no new version, 2544/wk. | 2026-11-19: no new version, 2298/wk. | 2026-11-25: no new version, 2678/wk. | 2026-11-28: no new version, 2704/wk. | 2026-12-01: no new version, 3216/wk. | 2026-12-05: no new version, 3480/wk. | 2026-12-09: no new version, 3271/wk."
         },
         {
             "npm": "svelte-json-tree",
             "repo": "tanhauhau/svelte-json-tree",
             "latest_version": "2.2.0",
             "last_publish": "2023-10-15",
-            "weekly_downloads": 4214,
+            "weekly_downloads": 4918,
             "svelte_peer": "^4.0.0",
             "stars": 190,
             "archived": false,
@@ -102,22 +102,22 @@
             "last_release": null,
             "error": null,
             "first_seen": "2026-09-02",
-            "note": "Svelte 4 peer, dormant since 2023-10-15. Superseded by the @sveltejs-scoped fork. Monitor only. Fetched manually (not in config watchlist)."
+            "note": "Svelte 4 peer, dormant since 2023-10-15. Superseded by the @sveltejs-scoped fork. Monitor only. Fetched manually (not in config watchlist). | 2026-10-03: fetched manually, no new version, 8772/wk. | 2026-10-06: no new version, 8124/wk. | 2026-10-11: no new version, 5409/wk. | 2026-10-15: no new version, 5594/wk. | 2026-10-20: no new version, 3333/wk (npm 0-day gap 10-13..10-15). | 2026-10-25: no new version, 3161/wk (npm 0-day gaps 10-19..21, 10-23..24). | 2026-10-29: no new version, 4167/wk (npm 0-day 10-21). | 2026-11-01: no new version, 5655/wk. | 2026-11-04: no new version, 5949/wk. | 2026-11-07: no new version, 5629/wk. | 2026-11-10: no new version, 5054/wk. | 2026-11-14: no new version, 6239/wk. | 2026-11-19: no new version, 8663/wk. | 2026-11-25: no new version, 11226/wk. | 2026-11-28: no new version, 10309/wk. | 2026-12-01: no new version, 8907/wk. | 2026-12-05: no new version, 6055/wk. | 2026-12-09: no new version, 4918/wk."
         },
         {
             "npm": "svelte-tree-view",
-            "repo": "TeemuKoivisto/svelte-tree-view",
+            "repo": "teemukoivisto/svelte-tree-view",
             "latest_version": "1.4.2",
             "last_publish": "2023-07-24",
-            "weekly_downloads": 43149,
+            "weekly_downloads": 51354,
             "svelte_peer": ">=3",
             "stars": 28,
             "archived": false,
             "pushed_at": "2026-08-02",
-            "last_release": null,
+            "last_release": "2023-07-24",
             "error": null,
             "first_seen": "2026-09-28",
-            "note": "NEW 2026-09-28 discovery. Unreleased Svelte 5 rewrite (runes, stable ids, aria) on master since Feb 2026, and a changeset-release branch is open. Fetched manually (not in config). HUM-19."
+            "note": "NEW 2026-09-28 discovery. Unreleased Svelte 5 rewrite (runes, stable ids, aria) on master since Feb 2026, and a changeset-release branch is open. Fetched manually (not in config). HUM-19. | 2026-10-03: fetched manually, no new version, 49034/wk. | 2026-10-06: no new version, 54837/wk. | 2026-10-11: no new version, 30995/wk. | 2026-10-15: no new version, 20153/wk. | 2026-10-20: no new version, 13094/wk (npm 0-day gap 10-13..10-15). | 2026-10-25: no new version, 15940/wk (npm 0-day gaps 10-19..21, 10-23..24). | 2026-10-29: no new version, 22108/wk (npm 0-day 10-21). | 2026-11-01: no new version, 32758/wk. | 2026-11-04: no new version, 50622/wk. | 2026-11-07: no new version, 59246/wk. | 2026-11-10: no new version, 63984/wk. | 2026-11-14: no new version, 52847/wk. | 2026-11-19: no new version, 53973/wk. | 2026-11-25: no new version, 35936/wk. | 2026-11-28: no new version, 25903/wk. | 2026-12-01: no new version, 29432/wk. | 2026-12-05: no new version, 47742/wk. | 2026-12-09: no new version, 51354/wk."
         }
     ],
     "page_only_rivals": [
@@ -126,9 +126,9 @@
             "repo": "mac-s-g/react-json-view",
             "latest_version": "1.21.3",
             "last_publish": "2021-03-09",
-            "weekly_downloads": 1875669,
+            "weekly_downloads": 1472248,
             "svelte_peer": null,
-            "stars": 3658,
+            "stars": 3657,
             "archived": false,
             "pushed_at": "2026-02-18",
             "last_release": null,
@@ -137,14 +137,14 @@
         {
             "npm": "@uiw/react-json-view",
             "repo": "uiwjs/react-json-view",
-            "latest_version": "2.0.0-alpha.43",
-            "last_publish": "2026-05-21",
-            "weekly_downloads": 864616,
+            "latest_version": "2.0.0-alpha.46",
+            "last_publish": "2026-11-19",
+            "weekly_downloads": 1511966,
             "svelte_peer": null,
-            "stars": 420,
+            "stars": 426,
             "archived": false,
-            "pushed_at": "2026-05-21",
-            "last_release": "2026-05-21",
+            "pushed_at": "2026-11-19",
+            "last_release": "2026-11-19",
             "error": null
         },
         {
@@ -152,7 +152,7 @@
             "repo": "TexteaInc/json-viewer",
             "latest_version": "4.0.1",
             "last_publish": "2024-12-15",
-            "weekly_downloads": 138308,
+            "weekly_downloads": 232843,
             "svelte_peer": null,
             "stars": 534,
             "archived": false,
@@ -161,11 +161,14 @@
             "error": null
         }
     ],
-    "download_note": "2026-09-28: downloads rose 21-63% across the whole field (self 994->1281, +29%); the rise is market-wide, not a relative shift.",
+    "download_note": "2026-12-09 (npm week 12-01..12-07): self 336 (-11%). zerodevx 27.5k (-7%), svelte-jsoneditor 41.7k (+19%), vanilla 354k (+9%), svelte-tree-view 51.4k (+8%), svelte-json-tree 4.9k (-19%), @sveltejs/svelte-json-tree 3.3k (-6%).",
     "open_gaps": [
         {
             "gap": "Find-in-JSON (search/filter within the tree)",
-            "who_has_it": ["svelte-jsoneditor", "@textea/json-viewer"],
+            "who_has_it": [
+                "svelte-jsoneditor",
+                "@textea/json-viewer"
+            ],
             "why_it_matters": "Documents large enough to need a viewer are large enough that scrolling for a key hurts.",
             "worth_doing": "maybe — pulls in state + highlight rendering, tension with the tiny/zero-dep pitch",
             "first_seen": "2026-08-23"
@@ -173,13 +176,13 @@
         {
             "gap": "Distribution, not features",
             "who_has_it": [
-                "@zerodevx/svelte-json-view (47k/wk)",
-                "svelte-tree-view (43k/wk)",
-                "vanilla-jsoneditor (262k/wk)",
-                "svelte-jsoneditor (40k/wk)",
-                "@sveltejs/svelte-json-tree (1.4k/wk, official org)"
+                "@zerodevx/svelte-json-view (27.5k/wk)",
+                "svelte-tree-view (51k/wk)",
+                "vanilla-jsoneditor (354k/wk)",
+                "svelte-jsoneditor (42k/wk)",
+                "@sveltejs/svelte-json-tree (3.3k/wk, official org)"
             ],
-            "why_it_matters": "1281 weekly downloads / 2 stars. 2026-09-28: GSC 28d impressions 107->207, avg pos 23.1->11.1.",
+            "why_it_matters": "336 weekly downloads / 3 stars. 2026-12-09: QueryHippo 28d impr 483->1140, clicks 16->10, pos 9.7->24.2 (deep-impression dilution; insufficient_volume, evidence 6a2b208e).",
             "worth_doing": "yes — SEO work is the highest-leverage lever right now",
             "first_seen": "2026-08-23"
         }
@@ -187,7 +190,9 @@
     "closed_gaps": [
         {
             "gap": "No comparison coverage for the closest Svelte 5 rival (@zerodevx/svelte-json-view)",
-            "who_has_it": ["@zerodevx/svelte-json-view"],
+            "who_has_it": [
+                "@zerodevx/svelte-json-view"
+            ],
             "why_it_matters": "Runes-native Svelte 5 read-only viewer at 36k/wk vs our 1k/wk, with no /compare page. Still missing from config.competitors (4th run).",
             "worth_doing": "yes — promote to config.competitors, add /compare page, audit which differentiators (snippets, SSR-safe ARIA ids, rjvl API parity, ARIA tree keyboarding) it lacks",
             "first_seen": "2026-09-02",
@@ -205,84 +210,103 @@
         "react-json-view-lite": {
             "validated_against_version": "2.5.0",
             "status": "clean",
-            "last_checked": "2026-09-28"
+            "last_checked": "2026-12-09"
         },
         "svelte-jsoneditor": {
-            "validated_against_version": "3.13.0",
-            "status": "clean",
-            "last_checked": "2026-09-28"
+            "validated_against_version": "3.13.1",
+            "status": "clean — 3.13.1 is deps/security only (fast-uri via ajv, #588); page pins no version",
+            "last_checked": "2026-12-09"
         },
         "vanilla-jsoneditor": {
-            "validated_against_version": "3.13.0",
-            "status": "clean",
-            "last_checked": "2026-09-28"
+            "validated_against_version": "3.13.1",
+            "status": "clean — 3.13.1 is deps/security only (fast-uri via ajv, #588); page pins no version",
+            "last_checked": "2026-12-09"
         },
         "react-json-view": {
             "validated_against_version": "1.21.3",
             "status": "clean — dormancy since March 2021 stated explicitly",
-            "last_checked": "2026-09-28"
+            "last_checked": "2026-12-09"
         },
         "@uiw/react-json-view": {
-            "validated_against_version": "2.0.0-alpha.43",
-            "status": "clean — 2.0 alpha framing accurate",
-            "last_checked": "2026-09-28"
+            "validated_against_version": "2.0.0-alpha.46",
+            "status": "clean — alpha.45/46 are fixes only (root Set/Map rendering #95, primitive/bigint typing, tests); still 2.0 alpha",
+            "last_checked": "2026-12-09"
         },
         "@textea/json-viewer": {
             "validated_against_version": "4.0.1",
             "status": "clean — dormancy since December 2024 stated explicitly",
-            "last_checked": "2026-09-28"
+            "last_checked": "2026-12-09"
         },
         "@zerodevx/svelte-json-view": {
-            "validated_against_version": "2.0.0",
-            "status": "clean — /compare/vs-zerodevx-svelte-json-view live on main (#42); Svelte 5 peer and them: cells accurate",
-            "last_checked": "2026-09-28"
+            "validated_against_version": "2.0.2",
+            "status": "clean — 2.0.2 is packaging-only (restores dist/bundled.js, their #18; only package.json/lockfile changed). Standalone-bundle claim now accurate again; 2.0.0 a11y claims stand (src/lib unchanged).",
+            "last_checked": "2026-12-09"
         },
-        "_note": "2026-09-28: no competitor version moved; Tier 1 clean for all 7 pages, Tier 2 gated off."
+        "_note": "2026-12-09: no competitor version changes -> Tier 2 skipped; compare-data.ts unchanged on origin/main; Tier 1 clean for all 7."
     },
     "upstream_parity": {
         "react-json-view-lite": {
             "parity_through": "2.5.0",
             "status": "complete",
-            "note": "upstream 12.5 months without a release (last 2025-09-06); nothing to port"
+            "note": "upstream 15 months without a release (last 2025-09-06); nothing to port (checked 2026-12-09)"
         }
     },
     "seo": {
-        "export_date": "2026-09-28",
-        "export_unchanged_since_last_run": false,
-        "export_age_days": 0,
+        "export_date": "2026-11-03",
+        "export_age_days": 4,
         "export_stale": false,
-        "trends_latest_date": "2026-09-25",
+        "trends_latest_date": "2026-12-06",
         "striking_distance": [
             {
                 "query": "react-json-view-lite",
-                "impressions": 53.0,
-                "position": 11.66
-            },
-            {
-                "query": "svelte json viewer",
-                "impressions": 35.0,
-                "position": 11.0
+                "impressions": 56,
+                "position": 6.2,
+                "source": "QueryHippo tracked trends 424dbb06, last 4 weeks"
             }
         ],
         "underperforming_pages": [
             {
-                "page": "https://jsonview.svelte.page/",
-                "impressions": 458.0,
-                "position": 13.92,
-                "ctr": 4.15
+                "page": "https://jsonview.svelte.page/compare/vs-react-json-view-lite",
+                "impressions": 74,
+                "position": 17.4,
+                "ctr": 0.0
+            },
+            {
+                "page": "https://jsonview.svelte.page/blog/react-json-view-lite-to-svelte",
+                "impressions": 68,
+                "position": 15.5,
+                "ctr": 0.0
+            },
+            {
+                "page": "https://jsonview.svelte.page/examples/accessibility",
+                "impressions": 159,
+                "position": 32.5,
+                "ctr": 0.0
             }
         ],
         "window_movement": {
-            "impressions": [107, 207],
-            "position": [23.07, 11.05],
-            "clicks": [4, 5]
+            "impressions": [
+                483,
+                1140
+            ],
+            "position": [
+                9.73,
+                24.21
+            ],
+            "clicks": [
+                16,
+                10
+            ],
+            "source": "QueryHippo evidence 6a2b208e-1d97-4165-bea3-7086efc38d4e (2026-10-12..11-08 vs 11-09..12-06); page opportunities 16fc43d2"
         },
         "recommendations_open": [
-            "test homepage title/meta against the existing keyword-led baseline; measure query-level CTR at comparable positions (HUM-10)",
-            "verify 'react-json-view-lite' query-to-page attribution in GSC after PR #39 (56b2d84); comparison metadata and internal links are already on main (HUM-11)",
-            "add @sveltejs/svelte-json-tree to config.watchlist / evaluate a source-verified comparison page (HUM-13)",
-            "add svelte-tree-view to config.watchlist; distinguish published releases from unreleased source changes (HUM-19)",
-            "check whether 'svelte json tree' continues to land on vs-textea-json-viewer; compare query/page pairs across matching GSC windows"
+            "homepage CTR >6% at same/better position (HUM-52; 28d CTR 3.8% at pos 18.9, Done-when not met)",
+            "react-json-view-lite clicks (HUM-54; pos 6.0, 0 clicks 12 weeks)",
+            "vs-uiw title/meta rewrite (HUM-96)",
+            "vs-svelte-jsoneditor title/meta rewrite (HUM-217)",
+            "add @sveltejs/svelte-json-tree to config.watchlist (HUM-59)",
+            "add svelte-tree-view to config.watchlist (HUM-61)",
+            "vs-zerodevx page zero impressions (HUM-287)"
         ],
         "recommendations_closed": [
             {
@@ -315,10 +339,76 @@
                 "closed": "2026-09-28",
                 "evidence": "HUM-12 cancelled by maintainer; Ahrefs turned off 2026-09"
             }
-        ]
+        ],
+        "lost_queries": [],
+        "newly_observed_pages": [],
+        "reobserved_queries": [
+            {
+                "query": "svelte json viewer",
+                "week": "2026-10-22",
+                "impressions": 2,
+                "clicks": 2,
+                "position": 1
+            },
+            {
+                "query": "json viewer svelte",
+                "week": "2026-10-22",
+                "impressions": 1,
+                "clicks": 1,
+                "position": 1
+            }
+        ],
+        "ignored_queries": [
+            {
+                "query": "webviewer svelte",
+                "impressions": 45,
+                "position": null,
+                "reason": "PDF/document-viewer intent mismatch"
+            }
+        ],
+        "homepage": {
+            "ctr": [
+                7.6,
+                2.9
+            ],
+            "impressions": [
+                132,
+                245
+            ],
+            "position": [
+                11.56,
+                24.67
+            ],
+            "evidence": "find_search_opportunities page 16fc43d2 (10-12..11-08 vs 11-09..12-06); change outcome 499acc3b unchanged: improved/limited (page evidence c84956a3)"
+        },
+        "newly_observed_queries": [
+            {
+                "query": "svelte family tree",
+                "impressions": 6,
+                "position": 65.7,
+                "page": "/examples/tailwind",
+                "note": "intent mismatch"
+            }
+        ],
+        "sitemap": {
+            "day": "2026-12-05",
+            "outcome": "ok",
+            "urls": 28,
+            "without_impressions": 1,
+            "without_impressions_urls": [
+                "/compare/vs-zerodevx-svelte-json-view"
+            ],
+            "not_in_sitemap": 2
+        },
+        "watch": "2026-12-09: dilution persisted a third run (28d pos 24.2, 10 clicks). /docs/themes picked up impressions; only vs-zerodevx has none. 365d page-one view insufficient_data (history from 2026-05-26).",
+        "low_ctr_queries": {
+            "evidence": "fbf8bb05-29bf-4ca1-80b5-36351cc331c3",
+            "items": [],
+            "note": "2026-12-09: query opportunities returned only 'webviewer svelte' impressions_decreased (intent mismatch); no low-CTR flags this window"
+        }
     },
     "repo_triage": {
-        "since": "2026-09-25",
+        "since": "2026-12-05",
         "new_external_prs": 0,
         "new_external_issues": 0,
         "awaiting_your_reply": 0,
@@ -332,8 +422,8 @@
     "delivery": {
         "channel": "C0BP5BF1UTX",
         "method": "webhook",
-        "status": "OK HTTP 200, posted once 2026-09-28",
-        "report_file": ".competitive-intel/reports/2026-09-28.md"
+        "status": "OK HTTP 200, posted once 2026-12-09",
+        "report_file": ".competitive-intel/reports/2026-12-09.md"
     },
     "watchlist_candidates_rejected": [
         {
@@ -353,34 +443,92 @@
         {
             "npm": "svelte-json-tree-auto",
             "latest_version": "0.1.0",
-            "weekly_downloads": 4103,
+            "weekly_downloads": 7786,
             "seen": "2026-09-24",
-            "reason": "2020 fork with no release beyond v0.1.0. Deferred pending evidence of maintained Svelte 5 support; download counts alone do not establish adoption or explain the traffic."
+            "reason": "2020 fork with no release beyond v0.1.0. Deferred pending evidence of maintained Svelte 5 support; download counts alone do not establish adoption or explain the traffic. | 2026-11-07: 16.8k/wk, still v0.1.0 (2020); rejection stands. | 2026-11-10: 11.3k/wk, still v0.1.0. | 2026-11-14: 7.1k/wk, still v0.1.0. | 2026-11-19: 6.7k/wk, still v0.1.0. | 2026-11-28: 4.8k/wk, still v0.1.0. | 2026-12-01: 5.6k/wk, still v0.1.0. | 2026-12-05: 6.6k/wk, still v0.1.0. | 2026-12-09: 7.8k/wk, still v0.1.0."
+        },
+        {
+            "npm": "@thebrenny/svelte-json-tree",
+            "latest_version": "2.3.1",
+            "weekly_downloads": 1,
+            "seen": "2026-10-15",
+            "reason": "negligible traction (1/wk)"
+        },
+        {
+            "npm": "magic-json-tree",
+            "latest_version": "2.0.2",
+            "weekly_downloads": 10,
+            "seen": "2026-11-10",
+            "reason": "negligible traction; Svelte 3 peer, last publish 2023-10"
+        },
+        {
+            "npm": "@flexiui/svelte-json-tree",
+            "latest_version": "0.0.2",
+            "weekly_downloads": 6,
+            "seen": "2026-11-10",
+            "reason": "negligible traction"
+        },
+        {
+            "npm": "@eraviart/svelte-json-tree",
+            "latest_version": "0.2.1",
+            "weekly_downloads": 5,
+            "seen": "2026-11-10",
+            "reason": "negligible traction; 2022 fork"
         }
     ],
     "tickets": {
-        "last_checked": "2026-09-28",
+        "last_checked": "2026-12-09",
+        "note": "2026-12-09: filed HUM-287 (vs-zerodevx zero impressions); no closures, no maintainer resolutions; HUM-52 verdict unchanged (improved/limited), not re-commented. origin/main unchanged at e6d3d9d.",
         "known": {
             "seo-homepage-title-meta": {
-                "identifier": "HUM-10",
-                "status": "todo"
+                "identifier": "HUM-52",
+                "status": "todo",
+                "previous_identifier": "HUM-10",
+                "change": {
+                    "id": "499acc3b-0410-442f-ac55-db3af491ce38",
+                    "ready_on": "2026-11-03",
+                    "verdict": "improved (limited; position worse 8.0->11.3) 2026-12-09 (unchanged)"
+                }
             },
             "seo-react-json-view-lite-target-page": {
-                "identifier": "HUM-11",
+                "identifier": "HUM-54",
                 "status": "todo",
-                "note": "Local scope correction: implementation merged in PR #39 (56b2d84); remaining work is GSC outcome verification. External ticket status has not been changed."
+                "previous_identifier": "HUM-11"
+            },
+            "seo-svelte-json-tree-landing-page": {
+                "identifier": "HUM-57",
+                "status": "done",
+                "previous_identifier": "HUM-87"
+            },
+            "watchlist-sveltejs-svelte-json-tree": {
+                "identifier": "HUM-59",
+                "status": "todo",
+                "previous_identifier": "HUM-13"
+            },
+            "watchlist-svelte-tree-view": {
+                "identifier": "HUM-61",
+                "status": "todo",
+                "previous_identifier": "HUM-19"
             },
             "seo-rank-tracker-zerodevx-keywords": {
                 "identifier": "HUM-12",
-                "status": "cancelled"
+                "status": "cancelled",
+                "note": "old instance"
             },
-            "watchlist-sveltejs-svelte-json-tree": {
-                "identifier": "HUM-13",
-                "status": "todo"
+            "seo-vs-uiw-title-meta": {
+                "identifier": "HUM-96",
+                "status": "todo",
+                "priority": "low"
             },
-            "watchlist-svelte-tree-view": {
-                "identifier": "HUM-19",
-                "status": "todo"
+            "seo-vs-svelte-jsoneditor-title-meta": {
+                "identifier": "HUM-217",
+                "status": "todo",
+                "priority": "low"
+            },
+            "seo-vs-zerodevx-no-impressions": {
+                "identifier": "HUM-287",
+                "status": "todo",
+                "priority": "low"
             }
         }
     },
@@ -389,5 +537,10 @@
         "main_commit": "efce046",
         "note": "Reconciled the existing September 28 snapshot with freshly fetched main. Metrics and external ticket statuses were retained from that snapshot, not independently refreshed. Historical reports remain unchanged.",
         "action_items_file": ".competitive-intel/analysis/2026-09-28-cleanup.md"
-    }
+    },
+    "queryhippo": {
+        "property_id": "eeb772c2-e6a8-4e40-beac-5cd4f10b20fa",
+        "data_as_of": "2026-12-06"
+    },
+    "git_note": "2026-12-09: checked-out branch chore/competitive-analysis is 3 commits behind origin/main (e6d3d9d) and 1 ahead."
 }
