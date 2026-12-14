@@ -165,10 +165,7 @@
     "open_gaps": [
         {
             "gap": "Find-in-JSON (search/filter within the tree)",
-            "who_has_it": [
-                "svelte-jsoneditor",
-                "@textea/json-viewer"
-            ],
+            "who_has_it": ["svelte-jsoneditor", "@textea/json-viewer"],
             "why_it_matters": "Documents large enough to need a viewer are large enough that scrolling for a key hurts.",
             "worth_doing": "maybe — pulls in state + highlight rendering, tension with the tiny/zero-dep pitch",
             "first_seen": "2026-08-23"
@@ -190,9 +187,7 @@
     "closed_gaps": [
         {
             "gap": "No comparison coverage for the closest Svelte 5 rival (@zerodevx/svelte-json-view)",
-            "who_has_it": [
-                "@zerodevx/svelte-json-view"
-            ],
+            "who_has_it": ["@zerodevx/svelte-json-view"],
             "why_it_matters": "Runes-native Svelte 5 read-only viewer at 36k/wk vs our 1k/wk, with no /compare page. Still missing from config.competitors (4th run).",
             "worth_doing": "yes — promote to config.competitors, add /compare page, audit which differentiators (snippets, SSR-safe ARIA ids, rjvl API parity, ARIA tree keyboarding) it lacks",
             "first_seen": "2026-09-02",
@@ -285,18 +280,9 @@
             }
         ],
         "window_movement": {
-            "impressions": [
-                483,
-                1140
-            ],
-            "position": [
-                9.73,
-                24.21
-            ],
-            "clicks": [
-                16,
-                10
-            ],
+            "impressions": [483, 1140],
+            "position": [9.73, 24.21],
+            "clicks": [16, 10],
             "source": "QueryHippo evidence 6a2b208e-1d97-4165-bea3-7086efc38d4e (2026-10-12..11-08 vs 11-09..12-06); page opportunities 16fc43d2"
         },
         "recommendations_open": [
@@ -367,18 +353,9 @@
             }
         ],
         "homepage": {
-            "ctr": [
-                7.6,
-                2.9
-            ],
-            "impressions": [
-                132,
-                245
-            ],
-            "position": [
-                11.56,
-                24.67
-            ],
+            "ctr": [7.6, 2.9],
+            "impressions": [132, 245],
+            "position": [11.56, 24.67],
             "evidence": "find_search_opportunities page 16fc43d2 (10-12..11-08 vs 11-09..12-06); change outcome 499acc3b unchanged: improved/limited (page evidence c84956a3)"
         },
         "newly_observed_queries": [
@@ -395,9 +372,7 @@
             "outcome": "ok",
             "urls": 28,
             "without_impressions": 1,
-            "without_impressions_urls": [
-                "/compare/vs-zerodevx-svelte-json-view"
-            ],
+            "without_impressions_urls": ["/compare/vs-zerodevx-svelte-json-view"],
             "not_in_sitemap": 2
         },
         "watch": "2026-12-09: dilution persisted a third run (28d pos 24.2, 10 clicks). /docs/themes picked up impressions; only vs-zerodevx has none. 365d page-one view insufficient_data (history from 2026-05-26).",
