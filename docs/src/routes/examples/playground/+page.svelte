@@ -30,7 +30,7 @@
             tag: 'DEMO',
             title: { accent: 'live playground', end: '.' },
             description:
-                'Edit JSON in real time, switch expansion behavior, and preview the rendered tree without leaving the page.',
+                'Edit JSON in real time, switch expansion behavior, and preview the rendered tree without leaving the page. See [Getting Started](/docs/getting-started) and [JsonView props](/docs/api/json-view).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

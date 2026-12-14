@@ -146,3 +146,4 @@ Or skip the prop swap entirely and let CSS variables switch based on a root clas
 
 - [Types & snippets](/docs/api/types) — the full `StyleProps` shape
 - [Snippet overrides](/docs/snippet-overrides) — when theming isn't enough and you need a custom renderer
+- [Tailwind + Svelte Motion example](/examples/tailwind-motion) — rounded Tailwind palettes paired with [@humanspeak/svelte-motion](https://motion.svelte.page)

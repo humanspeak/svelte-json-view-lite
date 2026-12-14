@@ -266,7 +266,7 @@
                 <div class="cta-row">
                     <a class="pri" href="/docs/getting-started">get started ↗</a>
                     <a href="/docs/api/json-view">api reference</a>
-                    <a href="/examples">examples</a>
+                    <a href="/examples">live JSON viewer examples</a>
                     <a href="/compare">compare</a>
                     <a href="/blog">blog</a>
                     <MotionButton
@@ -502,7 +502,7 @@
                         </p>
                         <div class="ai-cell-foot">~32 kB · open ↗</div>
                     </a>
-                    <a class="ai-cell" href="/docs" target="_blank" rel="noopener">
+                    <a class="ai-cell" href="/docs/getting-started" target="_blank" rel="noopener">
                         <div class="ai-cell-k">03 · per-page mirrors</div>
                         <h3><code>/docs/&lt;slug&gt;.md</code></h3>
                         <p>

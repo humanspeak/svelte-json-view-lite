@@ -30,7 +30,7 @@
             tag: 'THEMING',
             title: { accent: 'css variable themer', end: '.' },
             description:
-                'Tune the --sjv-* theme tokens live without replacing the viewer style map.',
+                'Tune the `--sjv-*` theme tokens live without replacing the viewer style map. Read the [Themes & CSS variables guide](/docs/themes) and [Types & snippets](/docs/api/types).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

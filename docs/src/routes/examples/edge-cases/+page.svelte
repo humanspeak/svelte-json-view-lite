@@ -30,7 +30,7 @@
             tag: 'VALUES',
             title: { accent: 'edge cases', end: '.' },
             description:
-                'Render dates, bigints, functions, nulls, empty containers, nested arrays, and long strings in one payload.',
+                'Render dates, bigints, functions, nulls, empty containers, nested arrays, and long strings in one payload. See [Types & snippets](/docs/api/types) and the [Migration Guide](/docs/migration).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

@@ -30,7 +30,7 @@
             tag: 'SNIPPETS',
             title: { accent: 'snippet overrides', end: '.' },
             description:
-                'Flip typed snippet renderers on and off to customize URLs, dates, booleans, numbers, and labels.',
+                'Flip typed snippet renderers on and off to customize URLs, dates, booleans, numbers, and labels. Read the [Snippet Overrides guide](/docs/snippet-overrides) and [Types & snippets](/docs/api/types).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,

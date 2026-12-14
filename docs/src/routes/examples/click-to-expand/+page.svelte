@@ -30,7 +30,7 @@
             tag: 'INTERACTION',
             title: { accent: 'click to expand', end: '.' },
             description:
-                'Toggle label-click expansion and watch beforeExpandChange veto decisions stream into a live event log.',
+                'Toggle label-click expansion and watch `beforeExpandChange` veto decisions stream into a live event log. See [JsonView props](/docs/api/json-view) and [Getting Started](/docs/getting-started).',
             snippet: demo,
             codeSnippet: code,
             notes: exampleNotes,
