@@ -1,14 +1,5 @@
-import { rehypeKeepCase } from '@humanspeak/docs-kit/mdsvex'
-import {
-    demoManifestPlugin,
-    docMirrorsPlugin,
-    exampleMirrorsPlugin,
-    indexNowPlugin,
-    llmsFullPlugin,
-    llmsPlugin,
-    sitemapManifestPlugin,
-    socialCardsPlugin
-} from '@humanspeak/docs-kit/vite'
+import { docsKitRehypePlugins } from '@humanspeak/docs-kit/mdsvex'
+import { docsKitVitePlugins } from '@humanspeak/docs-kit/vite'
 import adapter from '@sveltejs/adapter-cloudflare'
 import { sveltekit } from '@sveltejs/kit/vite'
 import { vitePreprocess } from '@sveltejs/vite-plugin-svelte'
@@ -31,78 +22,69 @@ const highlighter = await createHighlighter({
 
 export default defineConfig({
     plugins: [
-        sitemapManifestPlugin({
-            blogDir: false,
-            extraPages: comparisons.map((c) => ({
-                route: `/compare/${c.slug}`,
-                source: 'src/lib/compare-data.ts'
-            }))
-        }),
-        demoManifestPlugin({ split: true }),
-        docMirrorsPlugin({ siteUrl: 'https://jsonview.svelte.page' }),
-        exampleMirrorsPlugin({
-            siteUrl: 'https://jsonview.svelte.page',
-            sourceBaseUrl: 'https://github.com/humanspeak/svelte-json-view-lite/blob/main/docs'
-        }),
-        llmsFullPlugin({
-            siteUrl: 'https://jsonview.svelte.page',
-            pkgName: '@humanspeak/svelte-json-view-lite'
-        }),
-        llmsPlugin({
-            siteUrl: 'https://jsonview.svelte.page',
-            pkgName: 'Svelte JSON View Lite',
-            description:
-                'A fast, tiny JSON tree viewer for Svelte 5 with react-json-view-lite API parity, typed snippet overrides, SSR-safe ARIA tree semantics, CSS-variable theming, and zero runtime dependencies.',
+        ...docsKitVitePlugins({
+            config: docsConfig,
             comparisons: { ours, competitors: comparisons },
-            prepend: 'static/llms-prepend.md',
-            append: 'static/llms-append.md'
-        }),
-        socialCardsPlugin({
-            npmPackage: docsConfig.npmPackage,
-            defaultTitle: docsConfig.name,
-            defaultDescription:
-                'Fast, accessible JSON tree viewing for Svelte 5 with typed snippets and zero runtime dependencies.',
-            defaultFeatures: docsConfig.defaultFeatures,
-            extraPages: [
-                ...comparisons.map((c) => ({
-                    ogSlug: `compare-${c.slug}`,
-                    ogTitle: `vs ${c.name}`,
-                    ogTagline: c.tagline,
-                    ogFeatures: [
-                        'Feature Comparison',
-                        'Pros & Cons',
-                        'Migration Guide',
-                        'Honest Verdict'
-                    ]
-                })),
-                {
-                    ogSlug: 'blog-accessible-json-treeviews',
-                    ogTitle: 'Accessible JSON Tree Viewers in Svelte 5',
-                    ogTagline:
-                        'How to inspect structured data with tree semantics, typed snippets, and Svelte 5 runes.',
-                    ogFeatures: ['ARIA Treeview', 'Svelte 5', 'Snippet Overrides', 'Zero Deps']
-                },
-                {
-                    ogSlug: 'blog-react-json-view-lite-to-svelte',
-                    ogTitle: 'Coming to Svelte from React?',
-                    ogTagline: 'Move react-json-view-lite to Svelte 5, step by step.',
-                    ogFeatures: ['React Migration', 'API Parity', 'Typed Snippets', 'Svelte 5']
+            sitemap: {
+                extraPages: comparisons.map((c) => ({
+                    route: `/compare/${c.slug}`,
+                    source: 'src/lib/compare-data.ts'
+                }))
+            },
+            exampleMirrors: {
+                sourceBaseUrl: 'https://github.com/humanspeak/svelte-json-view-lite/blob/main/docs'
+            },
+            llms: {
+                pkgName: 'Svelte JSON View Lite',
+                description:
+                    'A fast, tiny JSON tree viewer for Svelte 5 with react-json-view-lite API parity, typed snippet overrides, SSR-safe ARIA tree semantics, CSS-variable theming, and zero runtime dependencies.',
+                prepend: 'static/llms-prepend.md',
+                append: 'static/llms-append.md',
+                fullOptions: {
+                    pkgName: '@humanspeak/svelte-json-view-lite'
                 }
-            ]
-        }),
-        // Submits changed URLs to IndexNow (Bing, Yandex, etc.) on deploy.
-        // Gated behind `--mode indexnow` so ordinary `vite build` never pings.
-        indexNowPlugin({
-            siteUrl: docsConfig.url,
-            key: indexNowKey,
-            productionMode: 'indexnow'
+            },
+            socialCards: {
+                defaultDescription:
+                    'Fast, accessible JSON tree viewing for Svelte 5 with typed snippets and zero runtime dependencies.',
+                extraPages: [
+                    ...comparisons.map((c) => ({
+                        ogSlug: `compare-${c.slug}`,
+                        ogTitle: `vs ${c.name}`,
+                        ogTagline: c.tagline,
+                        ogFeatures: [
+                            'Feature Comparison',
+                            'Pros & Cons',
+                            'Migration Guide',
+                            'Honest Verdict'
+                        ]
+                    })),
+                    {
+                        ogSlug: 'blog-accessible-json-treeviews',
+                        ogTitle: 'Accessible JSON Tree Viewers in Svelte 5',
+                        ogTagline:
+                            'How to inspect structured data with tree semantics, typed snippets, and Svelte 5 runes.',
+                        ogFeatures: ['ARIA Treeview', 'Svelte 5', 'Snippet Overrides', 'Zero Deps']
+                    },
+                    {
+                        ogSlug: 'blog-react-json-view-lite-to-svelte',
+                        ogTitle: 'Coming to Svelte from React?',
+                        ogTagline: 'Move react-json-view-lite to Svelte 5, step by step.',
+                        ogFeatures: ['React Migration', 'API Parity', 'Typed Snippets', 'Svelte 5']
+                    }
+                ]
+            },
+            indexNow: {
+                key: indexNowKey,
+                productionMode: 'indexnow'
+            }
         }),
         tailwindcss(),
         sveltekit({
             preprocess: [
                 vitePreprocess(),
                 mdsvex({
-                    rehypePlugins: [rehypeKeepCase],
+                    rehypePlugins: [...docsKitRehypePlugins],
                     extensions: ['.md', '.svx'],
                     highlight: {
                         highlighter: async (code, lang) => {

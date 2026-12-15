@@ -13,6 +13,7 @@ export interface ComparisonEntry extends Competitor {
 }
 
 export const ours: ComparisonOurs = {
+    docsBaseHref: '/docs/getting-started',
     name: 'Svelte JSON View Lite',
     npmPackage: '@humanspeak/svelte-json-view-lite',
     slug: 'svelte-json-view-lite',
