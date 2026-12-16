@@ -25,9 +25,10 @@
             'Display JSON in Svelte 5 with a lightweight, accessible tree viewer. Customize values with typed snippets, light/dark themes, and zero runtime dependencies.'
     }
 
+    const dependencyCount = $derived(String(packageStats.dependencyCount ?? '—'))
     const PKG_NAME = $derived(packageStats.name)
     const PKG_VERSION = $derived(packageStats.version)
-    const TARBALL_KB = $derived(
+    const TARBALL_KIB = $derived(
         packageStats.tarballBytes !== null
             ? Math.round(packageStats.tarballBytes / 102.4) / 10
             : null
@@ -39,11 +40,11 @@
         { k: 'aria', v: 'tree', n: 'keyboard-ready', ac: true },
         {
             k: 'tarball',
-            v: TARBALL_KB !== null ? String(TARBALL_KB) : '—',
-            sup: TARBALL_KB !== null ? 'kB' : undefined,
+            v: TARBALL_KIB !== null ? String(TARBALL_KIB) : '—',
+            sup: TARBALL_KIB !== null ? 'KiB' : undefined,
             n: 'packed (npm gz)'
         },
-        { k: 'runtime deps', v: '0', n: 'zero dependencies' },
+        { k: 'runtime deps', v: dependencyCount, n: 'direct npm dependencies' },
         { k: 'licence', v: 'MIT', n: 'upstream MIT' }
     ])
 
@@ -233,9 +234,9 @@
                 <div><span class="k">version</span> · <span class="v">{PKG_VERSION}</span></div>
                 <div>
                     <span class="k">tarball</span> ·
-                    <span class="v">{TARBALL_KB !== null ? `${TARBALL_KB} kB gz` : '—'}</span>
+                    <span class="v">{TARBALL_KIB !== null ? `${TARBALL_KIB} KiB gz` : '—'}</span>
                 </div>
-                <div><span class="k">deps</span> · <span class="v">0</span></div>
+                <div><span class="k">deps</span> · <span class="v">{dependencyCount}</span></div>
                 <div><span class="k">licence</span> · <span class="v">MIT</span></div>
                 <hr />
                 <div><span class="k">themes</span> · <span class="v">light / dark</span></div>
@@ -265,6 +266,7 @@
                 </p>
                 <div class="cta-row">
                     <a class="pri" href="/docs/getting-started">get started ↗</a>
+                    <a href="/docs/migration">migrate from React</a>
                     <a href="/docs/api/json-view">api reference</a>
                     <a href="/examples">live JSON viewer examples</a>
                     <a href="/compare">compare</a>
@@ -490,7 +492,7 @@
                             Compact map. Project blurb, feature list, prop catalogue, snippet slots,
                             doc URLs. Drop into any agent for ground-truth lookup.
                         </p>
-                        <div class="ai-cell-foot">~4 kB · open ↗</div>
+                        <div class="ai-cell-foot">Open documentation index ↗</div>
                     </a>
                     <a class="ai-cell" href="/llms-full.txt" target="_blank" rel="noopener">
                         <div class="ai-cell-k">02 · full</div>
@@ -500,7 +502,7 @@
                             and accessibility note — with code snippets. Optimised for LLM context
                             windows.
                         </p>
-                        <div class="ai-cell-foot">~32 kB · open ↗</div>
+                        <div class="ai-cell-foot">Open full documentation ↗</div>
                     </a>
                     <a class="ai-cell" href="/docs/getting-started" target="_blank" rel="noopener">
                         <div class="ai-cell-k">03 · per-page mirrors</div>
@@ -509,7 +511,7 @@
                             Every doc page mirrored as raw markdown. Append <code>.md</code> to any doc
                             URL to fetch the source the chatbot can quote verbatim.
                         </p>
-                        <div class="ai-cell-foot">7 docs · open ↗</div>
+                        <div class="ai-cell-foot">Open Markdown mirror ↗</div>
                     </a>
                 </div>
                 <div class="ai-prompt">

@@ -1,9 +1,19 @@
 ---
-title: Migration
+title: Migrate from react-json-view-lite to Svelte 5
 description: Port react-json-view-lite usage to Svelte JSON View Lite with matching prop names and Svelte snippets.
 ---
 
-# Migration
+<script>
+    import { getSeoContext } from '@humanspeak/docs-kit'
+
+    const seo = getSeoContext()
+    if (seo) {
+        seo.title = 'Migrate from react-json-view-lite to Svelte 5'
+        seo.description = 'Map React JSON viewer props to Svelte 5, replace custom render functions with snippets, and preserve expansion behavior and tree styles.'
+    }
+</script>
+
+# Migrate from react-json-view-lite to Svelte 5
 
 Svelte JSON View Lite intentionally follows [react-json-view-lite](/compare/vs-react-json-view-lite) closely. Most migrations are a component import change plus replacing React render functions with Svelte snippets when you need custom values.
 
@@ -24,6 +34,10 @@ npm i @humanspeak/svelte-json-view-lite
 
 <JsonView {data} style={defaultStyles} />
 ```
+
+## Finding keys and values
+
+The viewer has no built-in search box. To highlight a matching value, use a [custom snippet](/docs/snippet-overrides). To hide unrelated branches, filter the data before passing it to `JsonView`. Keep matching ancestors so the path stays visible. Filtering an array changes its displayed indices, so preserve the original path separately if users need to copy it.
 
 ## Prop Mapping
 
