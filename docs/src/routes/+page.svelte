@@ -266,6 +266,7 @@
                 </p>
                 <div class="cta-row">
                     <a class="pri" href="/docs/getting-started">get started ↗</a>
+                    <a href="/docs/migration">migrate from React</a>
                     <a href="/docs/api/json-view">api reference</a>
                     <a href="/examples">live JSON viewer examples</a>
                     <a href="/compare">compare</a>
@@ -491,7 +492,7 @@
                             Compact map. Project blurb, feature list, prop catalogue, snippet slots,
                             doc URLs. Drop into any agent for ground-truth lookup.
                         </p>
-                        <div class="ai-cell-foot">~4 kB · open ↗</div>
+                        <div class="ai-cell-foot">Open documentation index ↗</div>
                     </a>
                     <a class="ai-cell" href="/llms-full.txt" target="_blank" rel="noopener">
                         <div class="ai-cell-k">02 · full</div>
@@ -501,7 +502,7 @@
                             and accessibility note — with code snippets. Optimised for LLM context
                             windows.
                         </p>
-                        <div class="ai-cell-foot">~32 kB · open ↗</div>
+                        <div class="ai-cell-foot">Open full documentation ↗</div>
                     </a>
                     <a class="ai-cell" href="/docs/getting-started" target="_blank" rel="noopener">
                         <div class="ai-cell-k">03 · per-page mirrors</div>
@@ -510,7 +511,7 @@
                             Every doc page mirrored as raw markdown. Append <code>.md</code> to any doc
                             URL to fetch the source the chatbot can quote verbatim.
                         </p>
-                        <div class="ai-cell-foot">7 docs · open ↗</div>
+                        <div class="ai-cell-foot">Open Markdown mirror ↗</div>
                     </a>
                 </div>
                 <div class="ai-prompt">
